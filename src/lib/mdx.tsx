@@ -160,7 +160,11 @@ const components: MDXComponents = {
     return (
       <Image
         alt={String(alt)}
-        className={cn("m-0 mt-1 inline h-auto max-w-full", className)}
+        className={cn(
+          "m-0 mt-1 inline h-auto max-w-full",
+          !width && "w-auto",
+          className,
+        )}
         height={Number(height) || 450}
         src={src}
         unoptimized
