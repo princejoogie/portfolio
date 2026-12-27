@@ -11,48 +11,64 @@
     "github": "https://github.com/princejoogie",
     "githubLabel": "github.com/princejoogie"
   },
+  "summary": {
+    "text": "Full-stack engineer building AI agents for retail and customer support. Co-founded Umamin, an anonymous messaging platform that reached over 900,000 users.",
+    "umaminUrl": "https://github.com/omsimos/umamin"
+  },
   "skills": {
-    "languages": ["TypeScript", "Rust", "Swift", "Lua", "SQL"],
-    "technologies": [
-      "Next.js",
-      "React",
-      "Node.js",
-      "Vercel AI SDK",
+    "aiAndSearch": [
       "Mastra",
-      "Langfuse",
-      "OpenTelemetry",
+      "Vercel AI SDK",
       "MCP",
+      "LLM evaluation",
+      "Langfuse",
+      "Typesense"
+    ],
+    "languages": [
+      "TypeScript",
+      "Python",
+      "SQL",
+      "GraphQL",
+      "Rust",
+      "Swift",
+      "Lua"
+    ],
+    "webAndData": [
+      "React",
+      "Next.js",
+      "Node.js",
       "tRPC",
-      "OpenAPI",
-      "Prisma",
       "PostgreSQL",
-      "Typesense",
-      "Shopify APIs"
+      "Shopify APIs",
+      "OpenTelemetry",
+      "OpenAPI",
+      "Prisma"
     ]
   },
   "experience": [
     {
-      "company": "Vervio",
+      "company": "Vervio Digital",
       "title": "AI Engineer",
       "location": "Taguig City, Philippines",
       "dates": "Sep 2025 - Present",
       "bullets": [
-        "Built and launched an AI shopping assistant for a live retailer, covering product discovery, comparison, recommendations, and cart and checkout flows in an embedded storefront chat.",
-        "Raised correct product-widget responses from 15% to 100% in a key evaluation while reducing catalog prompt usage by about 83%.",
-        "Cut repeat AI image generation time by about 95% and paid generation requests by 67% with reusable outputs and caching."
+        "The share of tests with hallucinated Shopify product IDs fell from 50% to 20%. The AI shopping assistant used an estimated 83% fewer tokens for catalog categories and filters.",
+        "Improved search relevance by 35% with neural reranking. In an offline evaluation of 47 queries across three retail catalogs, mean NDCG@10 rose from 0.52 to 0.70.",
+        "Prototyped conversation memory compaction that cut LLM input by 76% in a four-turn benchmark, from 56,202 tokens to 13,254. The final Mastra processor shrank older search results by about 96% while preserving product names and IDs.",
+        "Cut cost per conversation by 26% in a retrieval benchmark across 21 shopping scenarios. Both strategies passed all required checks in about 67% of scored runs against live store collections.",
+        "Expanded the platform's Model Context Protocol (MCP) integration from 18 to 55 tools by generating tool definitions from API schemas. Enforced human approval for all 22 operations that modify data.",
+        "Cut build times for app changes by 85-88%, from 363 seconds to 43-55 seconds. Cached shared dependencies and reduced the container image from 470 MB to 115 MB."
       ]
     },
     {
       "company": "Focus Global Inc.",
       "title": "Senior Software Engineer",
       "location": "Taguig City, Philippines",
-      "dates": "May 2023 - 2025",
+      "dates": "2023 - 2025",
       "bullets": [
-        "Designed and developed OMNI, a custom e-commerce platform inspired by Shopify, built from the ground up to seamlessly integrate with existing ERP systems like Microsoft Dynamics AX.",
-        "Migrated multiple WordPress-based e-commerce websites to NextJS, utilizing OMNI as the backend and administrative platform.",
-        "Led the development of CHAI, a centralized platform powered by large language models (LLMs) to help businesses manage and respond to customer support queries across various social media and e-commerce platforms, including Facebook, Instagram, Shopee, Lazada, and Gmail.",
-        "Played a key leadership role in driving architectural decisions, setting technical direction, and standardizing workflows for the team.",
-        "Mentored and collaborated directly with a team of four or more developers, providing guidance on best practices and ensuring quality deliverables."
+        "Led development of CHAI, an LLM-powered inbox for five support channels. Agents could reply to messages on Facebook, Instagram, Shopee, Lazada, and Gmail without switching apps.",
+        "Designed and built OMNI, an e-commerce platform integrated with Microsoft Dynamics AX. Migrated WordPress storefronts to Next.js and centralized store management in OMNI.",
+        "Mentored 4+ developers, guided architecture decisions, and standardized development workflows."
       ]
     },
     {
@@ -61,9 +77,7 @@
       "location": "Taguig City, Philippines",
       "dates": "Oct 2022 - Dec 2022",
       "bullets": [
-        "Help customers communicate better with each other and automate messages between different social media platforms.",
-        "Create and managed buildkite pipelines for Continuous Integration.",
-        "Updated onboarding documents and setting up the local environments"
+        "Automated messages across social platforms and maintained continuous integration pipelines in Buildkite."
       ]
     },
     {
@@ -72,9 +86,7 @@
       "location": "Taguig City, Philippines",
       "dates": "Jul 2021 - Aug 2022",
       "bullets": [
-        "Worked on an all-in-one home services marketplace allowing you to connect everything you need for your home.",
-        "Migrated and optimized existing class based React components to functional React with hooks.",
-        "Contributed to the technical and architectural decisions like workflows, libraries used, and release dates."
+        "Migrated React class components to function components with Hooks for a home services marketplace."
       ]
     },
     {
@@ -83,9 +95,7 @@
       "location": "Taguig City, Philippines",
       "dates": "Jan 2018 - May 2021",
       "bullets": [
-        "Provided development and consulting services on Web, Mobile, and Desktop applications.",
-        "Create custom machine learning models used for various projects like object detection and image recognition.",
-        "Managed and overlooked two (2) developers while working on an e-commerce platform."
+        "Built computer vision models for object detection and led two developers on an e-commerce project."
       ]
     },
     {
@@ -94,8 +104,7 @@
       "location": "Taguig City, Philippines",
       "dates": "Oct 2018 - Oct 2019",
       "bullets": [
-        "Worked on a Farm-to-table platform that bridges farmers to consumers directly.",
-        "Developed and maintained a React-Native application for online bartering of goods and services."
+        "Developed a React Native bartering app and helped build a farm-to-consumer marketplace."
       ]
     }
   ],

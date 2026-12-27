@@ -23,11 +23,16 @@ export const getProfile = () => ({
 });
 
 export const getResume = () => ({
-  ...resume,
-  pdfUrl: new URL(
-    "/assets/JUGUILON_PRINCE_CARLO_RESUME.pdf",
-    getBaseUrl(),
-  ).toString(),
+  name: resume.name,
+  location: resume.location,
+  contact: resume.contact,
+  skills: {
+    languages: resume.skills.languages,
+    technologies: [...resume.skills.aiAndSearch, ...resume.skills.webAndData],
+  },
+  experience: resume.experience,
+  education: resume.education,
+  pdfUrl: new URL(constants.socials.resume, getBaseUrl()).toString(),
 });
 
 export const getProjects = (includeArchived = false) =>
