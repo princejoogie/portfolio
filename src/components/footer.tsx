@@ -8,11 +8,13 @@ const footerLinks = [
   { label: "X", href: constants.socials.twitter, external: true },
 ] as const;
 
+const currentYear = new Date().getFullYear();
+
 export const Footer = () => {
   return (
     <footer className="mt-16 border-t border-border py-8 text-sm text-muted-foreground">
       <div className="flex flex-col gap-3 sm:flex-row sm:items-center sm:justify-between">
-        <p>© {new Date().getFullYear()} Prince Carlo Juguilon.</p>
+        <p>© {currentYear} Prince Carlo Juguilon.</p>
         <nav
           aria-label="Footer navigation"
           className="flex flex-wrap items-center gap-x-4 gap-y-2"
