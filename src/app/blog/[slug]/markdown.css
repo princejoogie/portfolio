@@ -1,0 +1,147 @@
+@import "github-markdown-css/github-markdown.css";
+
+/*
+ * github-markdown-css picks its palette from the OS preference. These are the
+ * same values keyed to the site's own theme class instead.
+ */
+.light .markdown-body {
+  color-scheme: light;
+  --fgColor-danger: #d1242f;
+  --bgColor-attention-muted: #fff8c5;
+  --bgColor-muted: #f6f8fa;
+  --bgColor-neutral-muted: #818b981f;
+  --borderColor-accent-emphasis: #0969da;
+  --borderColor-attention-emphasis: #9a6700;
+  --borderColor-danger-emphasis: #cf222e;
+  --borderColor-default: #d1d9e0;
+  --borderColor-done-emphasis: #8250df;
+  --borderColor-success-emphasis: #1a7f37;
+  --fgColor-accent: #0969da;
+  --fgColor-attention: #9a6700;
+  --fgColor-done: #8250df;
+  --fgColor-muted: #59636e;
+  --fgColor-success: #1a7f37;
+  --bgColor-default: #ffffff;
+  --borderColor-muted: #d1d9e0b3;
+  --fgColor-default: #1f2328;
+  --focus-outlineColor: var(--borderColor-accent-emphasis);
+  --borderColor-neutral-muted: var(--borderColor-muted);
+}
+
+.dark .markdown-body {
+  color-scheme: dark;
+  --fgColor-accent: #4493f8;
+  --bgColor-attention-muted: #bb800926;
+  --bgColor-default: #0d1117;
+  --bgColor-muted: #151b23;
+  --bgColor-neutral-muted: #656c7633;
+  --borderColor-accent-emphasis: #1f6feb;
+  --borderColor-attention-emphasis: #9e6a03;
+  --borderColor-danger-emphasis: #da3633;
+  --borderColor-default: #3d444d;
+  --borderColor-done-emphasis: #8957e5;
+  --borderColor-success-emphasis: #238636;
+  --fgColor-attention: #d29922;
+  --fgColor-danger: #f85149;
+  --fgColor-default: #f0f6fc;
+  --fgColor-done: #ab7df8;
+  --fgColor-muted: #9198a1;
+  --fgColor-success: #3fb950;
+  --borderColor-muted: #3d444db3;
+  --focus-outlineColor: var(--borderColor-accent-emphasis);
+  --borderColor-neutral-muted: var(--borderColor-muted);
+}
+
+.markdown-body {
+  background-color: transparent;
+}
+
+/* github.com differs from github-markdown-css here. */
+.markdown-body a:not(.anchor) {
+  text-decoration: underline;
+}
+
+.markdown-body hr {
+  height: 1px;
+}
+
+/*
+ * Undo Tailwind's preflight where GitHub relies on browser defaults. :where()
+ * keeps these weaker than every github-markdown-css rule.
+ */
+:where(.markdown-body) :where(ul, ol) {
+  list-style: revert;
+}
+
+:where(.markdown-body) :where(img, svg) {
+  display: revert;
+  vertical-align: revert;
+}
+
+.markdown-body video {
+  max-height: 640px;
+  margin-bottom: var(--base-size-16);
+}
+
+.markdown-body .markdown-alert-title svg {
+  margin-right: var(--base-size-8);
+}
+
+/* The generated "Footnotes" heading is only for screen readers. */
+.markdown-body .sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+  border: 0;
+}
+
+/* Code blocks */
+.markdown-body figure[data-rehype-pretty-code-figure] {
+  margin: 0;
+}
+
+.markdown-body .highlight {
+  position: relative;
+}
+
+.markdown-body pre [data-line] span {
+  color: var(--shiki-light);
+}
+
+.dark .markdown-body pre [data-line] span {
+  color: var(--shiki-dark);
+}
+
+.markdown-body pre [data-highlighted-line] {
+  background-color: var(--bgColor-attention-muted);
+}
+
+.markdown-body .zeroclipboard-container {
+  position: absolute;
+  top: 0;
+  right: 0;
+}
+
+.markdown-body .zeroclipboard-container button {
+  display: grid;
+  place-items: center;
+  width: 28px;
+  height: 28px;
+  margin: var(--base-size-8);
+  color: var(--fgColor-muted);
+  cursor: pointer;
+  border-radius: 6px;
+}
+
+.markdown-body .zeroclipboard-container button:hover {
+  background-color: var(--bgColor-neutral-muted);
+}
+
+.markdown-body .zeroclipboard-container button[data-copied] {
+  color: var(--fgColor-success);
+}

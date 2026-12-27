@@ -1,3 +1,4 @@
+import "./markdown.css";
 import { ArrowLeft } from "lucide-react";
 import type { Metadata } from "next";
 import Link from "next/link";
@@ -81,7 +82,7 @@ const BlogItemPage = async (props: PageProps) => {
         ]}
       />
       <div className="w-full">
-        <div className="flex items-center justify-between text-sm text-muted-foreground">
+        <div className="mb-4 flex items-center justify-between text-sm text-muted-foreground">
           <Link
             href="/blog"
             replace
@@ -96,9 +97,7 @@ const BlogItemPage = async (props: PageProps) => {
             <p>{meta.date}</p>
           </div>
         </div>
-        <article className="prose-sm max-w-none dark:prose-invert">
-          {content}
-        </article>
+        <article className="markdown-body">{content}</article>
       </div>
 
       <hr className="my-2 border-border" />
