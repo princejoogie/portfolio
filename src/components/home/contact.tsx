@@ -65,6 +65,11 @@ export const Contact = () => {
           data-cal-namespace="30min"
           data-cal-link="joogie/30min"
           data-cal-config='{"layout":"month_view"}'
+          onClick={(event) => {
+            // Submitting the form is only the fallback until Cal's embed script
+            // has loaded and can open its modal for this click.
+            if (customElements.get("cal-modal-box")) event.preventDefault();
+          }}
         >
           Book a call
         </Button>
